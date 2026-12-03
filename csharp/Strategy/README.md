@@ -17,7 +17,7 @@ Board Game (3 kg) via Flat-Rate Shipping: $10
 ```
 
 ## Try This
-Add a `FreeAtFiveKgShipping` class implementing `IShippingStrategy` (both `Name` and `CalculateCost`) that returns `0m` when `package.WeightKg >= 5m` and `7m` otherwise. Add a test in `Sampler.Tests/StrategyTests.cs` and run `dotnet test --solution DesignPatternsSampler.slnx`. (Stuck? Check [SOLUTION.md](SOLUTION.md).)
+Add a `FreeAtFiveKgShipping` class implementing `IShippingStrategy` (both `Name` and `CalculateCost`) that returns `0m` when `package.WeightKg >= 5m` and `7m` otherwise. Add a test in `Sampler.Tests/StrategyTests.cs` and run `dotnet test --solution StrategyPatternSampler.slnx`. (Stuck? Check [SOLUTION.md](SOLUTION.md).)
 
 ## C# Tip
 In C#, an interface (`IShippingStrategy`) with small concrete classes is the standard way to name and inject strategies (for example, via dependency injection). For a one-method strategy without a name property, a `Func<Package, decimal>` delegate works too — similar to how TypeScript uses typed functions.

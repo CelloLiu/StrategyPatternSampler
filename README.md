@@ -1,4 +1,4 @@
-# Design Patterns Sampler (C# & TypeScript)
+# Strategy Pattern Sampler (C# & TypeScript)
 
 A free, hands-on **side-by-side Strategy pattern sampler** in modern **C# (.NET 11)** and **TypeScript (Node.js 24+)** — designed to expand cleanly as future language editions (Java, Go, Rust, Python) join the series.
 
@@ -16,7 +16,7 @@ Both editions solve the exact same shipping-cost problem with the same inputs, e
 ```bash
 cd csharp
 dotnet run --project Strategy
-dotnet test --solution DesignPatternsSampler.slnx
+dotnet test --solution StrategyPatternSampler.slnx
 ```
 
 ### TypeScript Edition (`Node.js 24+`)
@@ -29,7 +29,12 @@ npm test
 ```
 
 ## Want All 23 Gang of Four Patterns?
-This free sampler includes 1 lesson from the full **23-Pattern C# & TypeScript Guided Collection**, which covers every Creational, Structural, and Behavioral GoF pattern in learning order (Tier 1 Beginner → Tier 2 Intermediate → Tier 3 Advanced) with runnable demos, behavior tests, lesson guides, and worked `SOLUTION.md` files.
+This free sampler includes 1 lesson from the full **23 Design Patterns Workbook (C# & TypeScript)**, covering every Creational, Structural, and Behavioral GoF pattern across three progressive difficulty tiers — with runnable demos, automated tests, lesson guides, and 23 worked `SOLUTION.md` files:
+
+- **Get the full workbooks on Gumroad:** [23 Design Patterns Workbook (C# & TypeScript)](https://celloist81.gumroad.com/l/design-patterns-workbook)
+  - C# Edition (.NET 11) — **US$22**
+  - TypeScript Edition (Node.js 24+) — **US$22**
+  - C# + TypeScript Bundle — **US$33** *(Save 25% — get the second language half off)*
 
 ## License
 Free for personal study (download, run, and modify for your own learning). See [LICENSE](LICENSE) for full terms.
