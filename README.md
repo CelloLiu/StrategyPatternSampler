@@ -1,6 +1,6 @@
 # Strategy Pattern Sampler (C# & TypeScript)
 
-A free, hands-on **side-by-side Strategy pattern sampler** in modern **C# (.NET 11)** and **TypeScript (Node.js 24+)** — designed to expand cleanly as future language editions (Java, Go, Rust, Python) join the series.
+A free, hands-on **side-by-side Strategy pattern sampler** in modern **C# (.NET 11)** and **TypeScript (Node.js 24+)**. Possible future editions include JavaScript, Java, Go, Rust, and Python.
 
 Both editions solve the exact same shipping-cost problem with the same inputs, exercise, and expected output so you can directly compare how each language expresses the **Strategy** pattern naturally (interfaces and concrete classes in C# vs. typed functions in TypeScript) — complete with runnable demos, focused unit tests, an exercise, and a worked solution (`SOLUTION.md`).
 
