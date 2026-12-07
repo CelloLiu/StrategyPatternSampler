@@ -16,13 +16,12 @@ Add a test in `Sampler.Tests/StrategyTests.cs`:
 
 ```csharp
 [Fact]
-public void FreeAtFiveKgShipping_ChargesSevenUnderFiveKg_AndZeroAtOrAbove()
+public void FreeAtFiveKgShipping_ChargesSevenBelowFiveKg_AndZeroAtOrAbove()
 {
-    var light = new Package("Card Game", WeightKg: 2m);
-    var heavy = new Package("Board Game Bundle", WeightKg: 5m);
     var strategy = new FreeAtFiveKgShipping();
 
-    Assert.Equal(7m, light.CalculateShipping(strategy));
-    Assert.Equal(0m, heavy.CalculateShipping(strategy));
+    Assert.Equal(7m, new Package("Just Under", WeightKg: 4.99m).CalculateShipping(strategy));
+    Assert.Equal(0m, new Package("Exact Cutoff", WeightKg: 5.00m).CalculateShipping(strategy));
+    Assert.Equal(0m, new Package("Just Over", WeightKg: 5.01m).CalculateShipping(strategy));
 }
 ```
