@@ -21,3 +21,16 @@ Add a `FreeAtFiveKgShipping` class implementing `IShippingStrategy` (both `Name`
 
 ## C# Tip
 In C#, an interface (`IShippingStrategy`) with small concrete classes is the standard way to name and inject strategies (for example, via dependency injection). For a one-method strategy without a name property, a `Func<Package, decimal>` delegate works too — similar to how TypeScript uses typed functions.
+
+## C# Syntax Used in the Video
+
+| Syntax | Plain-English explanation |
+| :--- | :--- |
+| `record Package(...)` | A concise way to define our package and the data it holds. |
+| `=>` | A shorter way to write a method or property using one expression. |
+| `5m` | The `m` makes the number a `decimal`, commonly used for money. |
+| `this` | The current object, which is our `Package` in this example. |
+| `IShippingStrategy[]` | An array of shipping rules that implement the same interface. |
+| `[ ... ]` | A collection expression used here to create the array. |
+| `foreach` | Runs the same code once for each shipping rule. |
+| `ThrowIfNull` | Stops execution with an exception if no strategy was supplied. |

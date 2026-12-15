@@ -19,6 +19,8 @@ dotnet run --project Strategy
 dotnet test --solution StrategyPatternSampler.slnx
 ```
 
+New to modern C# syntax (`record`, `=>`, `5m`, `[ ... ]`)? See the [C# syntax quick reference](csharp/Strategy/README.md#c-syntax-used-in-the-video) or watch the [7-minute C# video walkthrough](https://youtu.be/jvhbTLNOv3U).
+
 ### TypeScript Edition (`Node.js 24+`)
 ```bash
 cd typescript
