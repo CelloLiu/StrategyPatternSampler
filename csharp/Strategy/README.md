@@ -34,3 +34,6 @@ In C#, an interface (`IShippingStrategy`) with small concrete classes is the sta
 | `[ ... ]` | A collection expression used here to create the array. |
 | `foreach` | Runs the same code once for each shipping rule. |
 | `ThrowIfNull` | Stops execution with an exception if no strategy was supplied. |
+
+## Next Lesson
+Ready for a second C# pattern? Try the [Decorator Pattern in C# on Gumroad](https://celloist81.gumroad.com/l/decorator-pattern-csharp?utm_source=github&utm_medium=readme&utm_campaign=decorator-lesson&utm_content=lesson-readme) *(paid, from US$2.99 — video lesson, runnable `.NET 11` workbook code, or both)*.
