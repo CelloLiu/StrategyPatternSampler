@@ -34,9 +34,9 @@ npm test
 This free sampler includes 1 lesson from the full **23 Design Patterns Workbook (C# & TypeScript)**, covering every Creational, Structural, and Behavioral GoF pattern across three progressive difficulty tiers — with runnable demos, automated tests, lesson guides, and 23 worked `SOLUTION.md` files:
 
 - **Get the full workbooks on Gumroad:** [23 Design Patterns Workbook (C# & TypeScript)](https://celloist81.gumroad.com/l/design-patterns-workbook)
-  - C# Edition (.NET 11) — **US$22**
-  - TypeScript Edition (Node.js 24+) — **US$22**
-  - C# + TypeScript Bundle — **US$33** *(Save 25% — get the second language half off)*
+  - C# Edition (.NET 11) — **US$29.99**
+  - TypeScript Edition (Node.js 24+) — **US$29.99**
+  - C# + TypeScript Bundle — **US$49.99** *(Save US$9.99 compared to buying both editions separately)*
 
 ## License
 Free for personal study (download, run, and modify for your own learning). See [LICENSE](LICENSE) for full terms.
