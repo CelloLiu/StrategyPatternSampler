@@ -35,5 +35,60 @@ In C#, an interface (`IShippingStrategy`) with small concrete classes is the sta
 | `foreach` | Runs the same code once for each shipping rule. |
 | `ThrowIfNull` | Stops execution with an exception if no strategy was supplied. |
 
+## The Three Strategy Roles (plus the Client that uses them)
+
+| Role | Class in Sampler | Responsibility |
+| :--- | :--- | :--- |
+| **Strategy** | `IShippingStrategy` | Shared interface (`Name` and `CalculateCost(Package package)`). |
+| **Concrete Strategies** | `StandardShipping`, `ExpressShipping`, `FlatRateShipping` | Individual shipping formulas, each isolated in its own class. |
+| **Context** | `Package` | Holds the item and weight, and delegates `CalculateShipping(strategy)` to `strategy.CalculateCost(this)`. |
+| **Client** *(uses the pattern)* | `Program.cs` | Chooses which strategy object(s) to pass to `Package`. |
+
+## Strategy in `.NET`: `List<T>.Sort(IComparer<T>)` *(Illustrative Example)*
+You already use Strategy in `.NET` whenever you pass a custom comparer to `List<T>.Sort` *(below, `SortByPrice` and `SortByName` are illustrative classes — each is your own class implementing `IComparer<Product>`)*:
+
+```csharp
+products.Sort(new SortByPrice());
+products.Sort(new SortByName());
+```
+
+`List<T>` stays completely unchanged — you swap the sorting rule by passing a different `IComparer<T>` strategy.
+
+## Guided Video Example (`StorePickup`, `$0` — Illustrative)
+In the video lesson, we add `StorePickup` (`$0`) as a quick guided example before the independent `FreeAtFiveKgShipping` exercise. To try it yourself, add `StorePickup` to `Strategy/Implementation.cs`:
+
+```csharp
+public class StorePickup : IShippingStrategy
+{
+    public string Name => "Store Pickup";
+    public decimal CalculateCost(Package package) => 0m;
+}
+```
+
+Then include `new StorePickup()` in the `strategies` array in `Strategy/Program.cs`:
+
+```csharp
+IShippingStrategy[] strategies =
+[
+    new StandardShipping(),
+    new ExpressShipping(),
+    new FlatRateShipping(),
+    new StorePickup()
+];
+```
+
+Expected output when running `dotnet run --project Strategy`:
+```text
+Board Game (3 kg) via Standard Shipping: $8
+Board Game (3 kg) via Express Shipping: $21
+Board Game (3 kg) via Flat-Rate Shipping: $10
+Board Game (3 kg) via Store Pickup: $0
+```
+
+## Independent Exercise (`FreeAtFiveKgShipping`)
+Implement `FreeAtFiveKgShipping` in `Strategy/Implementation.cs`. Shipping is free for packages weighing `5 kg` or more (`WeightKg >= 5m`) and costs **`$7`** for lighter packages.
+
+The starter test suite does not automatically test this exercise — add your own xUnit v3 tests in `Sampler.Tests/StrategyTests.cs` covering **`4.99 kg`**, **`5.00 kg`**, and **`5.01 kg`** and run `dotnet test --solution StrategyPatternSampler.slnx` before checking `SOLUTION.md`.
+
 ## Next Lesson
 Ready for a second C# pattern? Try the [Decorator Pattern in C# on Gumroad](https://celloist81.gumroad.com/l/decorator-pattern-csharp?utm_source=github&utm_medium=readme&utm_campaign=decorator-lesson&utm_content=lesson-readme) *(paid, from US$2.99 — video lesson, runnable `.NET 11` workbook code, or both)*.
