@@ -40,6 +40,14 @@ How do you add new behavior to an existing object without changing its original 
   - Video Only (4:26 core + 7:42 extended) — **US$3.99**
   - Video + Workbook Code — **US$5.99** *(Best Value)*
 
+### The Factory Method Pattern in C# (Paid, from US$2.99)
+How do you add a new notification channel (Email, SMS, Slack) without editing the shared `Send()` method? Learn how one base class keeps the sending steps in one place while each subclass decides which notification to create — with an animated walkthrough (4:35 core lesson + 7:08 extended cut bonus), runnable `.NET 11` code, an included xUnit v3 test, exercises, and worked solutions:
+
+- **[Explore the Factory Method Pattern in C# on Gumroad](https://celloist81.gumroad.com/l/factory-method-pattern-csharp?utm_source=github&utm_medium=readme&utm_campaign=factory-method-lesson)**
+  - Workbook Code only — **US$2.99**
+  - Video Only (4:35 core + 7:08 extended) — **US$3.99**
+  - Video + Workbook Code — **US$5.99** *(Best Value)*
+
 ## Want All 23 Gang of Four Patterns?
 This free sampler includes 1 lesson from the full **23 Design Patterns Workbook (C# & TypeScript)**, covering every Creational, Structural, and Behavioral GoF pattern across three progressive difficulty tiers — with runnable demos, automated tests, lesson guides, and 23 worked `SOLUTION.md` files:
 

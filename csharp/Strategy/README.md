@@ -90,5 +90,5 @@ Implement `FreeAtFiveKgShipping` in `Strategy/Implementation.cs`. Shipping is fr
 
 The starter test suite does not automatically test this exercise — add your own xUnit v3 tests in `Sampler.Tests/StrategyTests.cs` covering **`4.99 kg`**, **`5.00 kg`**, and **`5.01 kg`** and run `dotnet test --solution StrategyPatternSampler.slnx` before checking `SOLUTION.md`.
 
-## Next Lesson
-Ready for a second C# pattern? Try the [Decorator Pattern in C# on Gumroad](https://celloist81.gumroad.com/l/decorator-pattern-csharp?utm_source=github&utm_medium=readme&utm_campaign=decorator-lesson&utm_content=lesson-readme) *(paid, from US$2.99 — video lesson, runnable `.NET 11` workbook code, or both)*.
+## Next Lessons
+Ready for another C# pattern? Try the [Decorator Pattern in C#](https://celloist81.gumroad.com/l/decorator-pattern-csharp?utm_source=github&utm_medium=readme&utm_campaign=decorator-lesson&utm_content=lesson-readme) or the [Factory Method Pattern in C#](https://celloist81.gumroad.com/l/factory-method-pattern-csharp?utm_source=github&utm_medium=readme&utm_campaign=factory-method-lesson&utm_content=lesson-readme) on Gumroad *(paid, from US$2.99 each — video lesson, runnable `.NET 11` workbook code, or both)*.
